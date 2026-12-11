@@ -3,18 +3,16 @@
 import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { usePathname, useRouter } from "next/navigation";
-import { LogOut, Menu, X } from "lucide-react";
+import { usePathname } from "next/navigation";
+import { Menu, X } from "lucide-react";
 import { BRAND_ASSETS, SITE_NAVIGATION } from "@/lib/tokens";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
 
 export function Header() {
   const pathname = usePathname();
-  const router = useRouter();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
-  const [signingOut, setSigningOut] = useState(false);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -30,22 +28,11 @@ export function Header() {
     return null;
   }
 
-  const handleSignOut = async () => {
-    setSigningOut(true);
-    try {
-      await fetch("/api/auth/logout", { method: "POST" });
-    } finally {
-      router.push("/access");
-      router.refresh();
-      setSigningOut(false);
-    }
-  };
-
   return (
     <header className="sticky top-0 z-40 w-full border-b border-border bg-pure-white transition-all duration-200">
       <Container>
         <div
-          className={`flex items-center justify-between gap-6 transition-all duration-200 ${
+          className={`flex items-center justify-between gap-8 transition-all duration-200 ${
             isScrolled ? "h-16" : "h-[88px]"
           }`}
         >
@@ -70,7 +57,7 @@ export function Header() {
 
           <nav
             aria-label="Primary navigation"
-            className="hidden items-center gap-7 lg:flex"
+            className="hidden items-center gap-8 lg:flex"
           >
             {SITE_NAVIGATION.map((item) => {
               const isActive = pathname === item.href;
@@ -91,7 +78,7 @@ export function Header() {
             })}
           </nav>
 
-          <div className="hidden items-center gap-3 lg:flex">
+          <div className="hidden lg:block">
             <Button
               href="/contact"
               variant="primary"
@@ -104,18 +91,6 @@ export function Header() {
             >
               Schedule a Confidential Conversation
             </Button>
-
-            <button
-              type="button"
-              onClick={handleSignOut}
-              disabled={signingOut}
-              title="Sign out and lock website"
-              aria-label="Sign out and lock website"
-              className="inline-flex h-9 items-center gap-1.5 rounded-[2px] border border-border px-2.5 font-sans text-[12px] font-semibold text-slate transition-colors hover:border-navy hover:text-navy focus-visible:outline-2 focus-visible:outline-gold cursor-pointer disabled:opacity-50"
-            >
-              <LogOut className="h-3.5 w-3.5" aria-hidden="true" />
-              <span className="sr-only xl:not-sr-only">Sign Out</span>
-            </button>
           </div>
 
           <button
@@ -142,7 +117,7 @@ export function Header() {
                   {item.label}
                 </Link>
               ))}
-              <div className="pt-2 space-y-2.5">
+              <div className="pt-2">
                 <Button
                   href="/contact"
                   variant="primary"
@@ -152,15 +127,6 @@ export function Header() {
                 >
                   Schedule a Confidential Conversation
                 </Button>
-                <button
-                  type="button"
-                  onClick={handleSignOut}
-                  disabled={signingOut}
-                  className="inline-flex w-full items-center justify-center gap-2 rounded-[2px] border border-border bg-warm-white py-2.5 font-sans text-[13px] font-semibold text-slate transition-colors hover:border-navy hover:text-navy cursor-pointer"
-                >
-                  <LogOut className="h-3.5 w-3.5" aria-hidden="true" />
-                  <span>Sign Out</span>
-                </button>
               </div>
             </nav>
           </div>
