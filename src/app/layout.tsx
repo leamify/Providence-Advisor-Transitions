@@ -28,6 +28,10 @@ export const metadata: Metadata = {
   },
   description:
     "Providence partners with established independent FIA producers to explore liquidity, continued growth and transition options — on their own timeline.",
+  robots: {
+    index: false,
+    follow: false,
+  },
 };
 
 export default function RootLayout({

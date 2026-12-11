@@ -1,5 +1,8 @@
+"use client";
+
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { BRAND_ASSETS, SITE_NAVIGATION } from "@/lib/tokens";
 import { Container } from "@/components/ui/Container";
 
@@ -17,6 +20,12 @@ function LinkedInIcon() {
 }
 
 export function Footer() {
+  const pathname = usePathname();
+
+  if (pathname === "/access") {
+    return null;
+  }
+
   return (
     <footer className="border-t border-pure-white/15 bg-navy text-pure-white">
       <Container className="py-12 md:py-16">
