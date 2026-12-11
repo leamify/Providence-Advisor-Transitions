@@ -3,12 +3,14 @@
 import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
 import { BRAND_ASSETS, SITE_NAVIGATION } from "@/lib/tokens";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
 
 export function Header() {
+  const pathname = usePathname();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
 
@@ -53,15 +55,23 @@ export function Header() {
             aria-label="Primary navigation"
             className="hidden items-center gap-8 lg:flex"
           >
-            {SITE_NAVIGATION.map((item) => (
-              <Link
-                key={item.href}
-                href={item.href}
-                className="font-sans text-[14px] font-semibold text-navy/85 transition-colors hover:text-gold whitespace-nowrap"
-              >
-                {item.label}
-              </Link>
-            ))}
+            {SITE_NAVIGATION.map((item) => {
+              const isActive = pathname === item.href;
+              return (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  aria-current={isActive ? "page" : undefined}
+                  className={`font-sans text-[14px] font-semibold transition-colors whitespace-nowrap ${
+                    isActive
+                      ? "text-navy underline decoration-gold decoration-2 underline-offset-8"
+                      : "text-navy/85 hover:text-gold"
+                  }`}
+                >
+                  {item.label}
+                </Link>
+              );
+            })}
           </nav>
 
           <div className="hidden lg:block">

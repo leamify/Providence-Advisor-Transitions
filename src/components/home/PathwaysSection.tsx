@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import Link from "next/link";
 import { ArrowRight, Handshake, Landmark, TrendingUp } from "lucide-react";
 import { Container } from "@/components/ui/Container";
@@ -26,25 +27,31 @@ const PATHWAYS = [
   },
 ] as const;
 
-export function PathwaysSection() {
+interface PathwaysSectionProps {
+  headingTitle?: ReactNode;
+  subtitle?: string;
+}
+
+export function PathwaysSection({
+  headingTitle = (
+    <>
+      Three pathways. One
+      <br />
+      flexible partnership.
+    </>
+  ),
+  subtitle = "Each pathway carries equal standing. Discussions are tailored to what you want to preserve and build next.",
+}: PathwaysSectionProps) {
   return (
     <section className="bg-warm-white py-16 md:py-20 lg:py-24">
       <Container>
         <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
-          <SectionHeading
-            eyebrow="PARTNERSHIP PATHWAYS"
-            title={
-              <>
-                Three pathways. One
-                <br />
-                flexible partnership.
-              </>
-            }
-          />
-          <p className="max-w-[390px] font-sans text-[15px] leading-[1.6] text-slate">
-            Each pathway carries equal standing. Discussions are tailored to
-            what you want to preserve and build next.
-          </p>
+          <SectionHeading eyebrow="PARTNERSHIP PATHWAYS" title={headingTitle} />
+          {subtitle ? (
+            <p className="max-w-[390px] font-sans text-[15px] leading-[1.6] text-slate">
+              {subtitle}
+            </p>
+          ) : null}
         </div>
 
         <div className="mt-10 divide-y divide-border border border-border bg-pure-white">

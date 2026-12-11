@@ -11,6 +11,15 @@ export const BRAND_ASSETS = {
   logoDark: "/brand/providence-logo-dark.svg",
   heroDesktop: "/images/hero/office-desktop.png",
   heroMobile: "/images/hero/office-mobile.png",
+  aboutDesktop: "/images/about/office-desktop.png",
+  aboutMobile: "/images/about/office-mobile.png",
+  howItWorksHero: "/images/how-it-works/hero.png",
+  pathwaysHero: "/images/pathways/hero.png",
+  pathwayInvestGrow: "/images/pathways/invest-grow.png",
+  pathwayPartnerTransition: "/images/pathways/partner-transition.png",
+  pathwayRetireTerms: "/images/pathways/retire-terms.png",
+  bookWorthHero: "/images/book-worth/hero.png",
+  contactHero: "/images/contact/hero.png",
 } as const;
 
 export const COLORS = {
