@@ -1,0 +1,123 @@
+"use client";
+
+import { useEffect, useState } from "react";
+import Image from "next/image";
+import Link from "next/link";
+import { Menu, X } from "lucide-react";
+import { BRAND_ASSETS, SITE_NAVIGATION } from "@/lib/tokens";
+import { Container } from "@/components/ui/Container";
+import { Button } from "@/components/ui/Button";
+
+export function Header() {
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [isScrolled, setIsScrolled] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setIsScrolled(window.scrollY > 40);
+    };
+
+    handleScroll();
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
+
+  return (
+    <header className="sticky top-0 z-40 w-full border-b border-border bg-pure-white transition-all duration-200">
+      <Container>
+        <div
+          className={`flex items-center justify-between gap-8 transition-all duration-200 ${
+            isScrolled ? "h-16" : "h-[88px]"
+          }`}
+        >
+          <Link
+            href="/"
+            className="flex shrink-0 items-center overflow-hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
+            aria-label="Providence Advisor Transitions — Home"
+          >
+            <Image
+              src={BRAND_ASSETS.logoColour}
+              alt="Providence Advisor Transitions"
+              width={116}
+              height={116}
+              priority
+              className={`object-contain transition-all duration-200 ${
+                isScrolled
+                  ? "-my-3 h-[84px] w-[84px]"
+                  : "-my-4 h-[116px] w-[116px]"
+              }`}
+            />
+          </Link>
+
+          <nav
+            aria-label="Primary navigation"
+            className="hidden items-center gap-8 lg:flex"
+          >
+            {SITE_NAVIGATION.map((item) => (
+              <Link
+                key={item.href}
+                href={item.href}
+                className="font-sans text-[14px] font-semibold text-navy/85 transition-colors hover:text-gold whitespace-nowrap"
+              >
+                {item.label}
+              </Link>
+            ))}
+          </nav>
+
+          <div className="hidden lg:block">
+            <Button
+              href="/contact"
+              variant="primary"
+              size="sm"
+              className={`normal-case tracking-normal transition-all duration-200 ${
+                isScrolled
+                  ? "px-5 py-2.5 text-[12px]"
+                  : "px-6 py-3.5 text-[13px]"
+              }`}
+            >
+              Schedule a Confidential Conversation
+            </Button>
+          </div>
+
+          <button
+            type="button"
+            onClick={() => setMobileMenuOpen((prev) => !prev)}
+            className="inline-flex h-10 w-10 items-center justify-center border border-border bg-pure-white text-navy lg:hidden"
+            aria-expanded={mobileMenuOpen}
+            aria-label={mobileMenuOpen ? "Close navigation menu" : "Open navigation menu"}
+          >
+            {mobileMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+          </button>
+        </div>
+
+        {mobileMenuOpen ? (
+          <div className="border-t border-border py-6 lg:hidden">
+            <nav aria-label="Mobile navigation" className="flex flex-col gap-4">
+              {SITE_NAVIGATION.map((item) => (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  onClick={() => setMobileMenuOpen(false)}
+                  className="font-sans text-[15px] font-normal text-navy transition-colors hover:text-gold"
+                >
+                  {item.label}
+                </Link>
+              ))}
+              <div className="pt-2">
+                <Button
+                  href="/contact"
+                  variant="primary"
+                  size="md"
+                  className="w-full"
+                  onClick={() => setMobileMenuOpen(false)}
+                >
+                  Schedule a Confidential Conversation
+                </Button>
+              </div>
+            </nav>
+          </div>
+        ) : null}
+      </Container>
+    </header>
+  );
+}

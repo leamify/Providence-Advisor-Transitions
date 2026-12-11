@@ -1,0 +1,27 @@
+export const SITE_NAVIGATION = [
+  { label: "About Providence", href: "/about" },
+  { label: "Partnership Pathways", href: "/partnership-pathways" },
+  { label: "How It Works", href: "/how-it-works" },
+  { label: "What Is Your Book Worth?", href: "/book-worth" },
+  { label: "Contact", href: "/contact" },
+] as const;
+
+export const BRAND_ASSETS = {
+  logoColour: "/brand/providence-logo-colour.svg",
+  logoDark: "/brand/providence-logo-dark.svg",
+  heroDesktop: "/images/hero/office-desktop.png",
+  heroMobile: "/images/hero/office-mobile.png",
+} as const;
+
+export const COLORS = {
+  navy: "#092A40",
+  navySoft: "#163349",
+  gold: "#B69A50",
+  goldTint: "#F5F0E1",
+  warmWhite: "#F7F6F2",
+  surfaceContainer: "#E7E3D8",
+  surfaceContainerLow: "#EFECE4",
+  slate: "#344454",
+  white: "#FFFFFF",
+  border: "#D9D4C7",
+} as const;
