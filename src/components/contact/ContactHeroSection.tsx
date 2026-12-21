@@ -17,35 +17,30 @@ export function ContactHeroSection() {
             </div>
 
             <h1 className="font-serif text-[34px] font-bold leading-[1.15] tracking-[-0.015em] text-navy md:text-[48px] lg:text-[52px]">
-              Start a conversation
-              <br />
-              about what
-              <br />
-              comes next.
+              What would you like to explore?
             </h1>
 
-            <p className="mt-5 max-w-[520px] font-sans text-[16px] leading-[1.6] text-slate md:text-[17px]">
-              Providence works with established FIA advisors to explore
-              financial flexibility, continued production and potential
-              transition opportunities.
+            <p className="mt-5 max-w-[540px] font-sans text-[16px] leading-[1.6] text-slate md:text-[17px]">
+              Start with a question, a conversation or a closer look at your
+              practice.
             </p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4">
               <Button
-                href="#schedule"
+                href="#assessment"
                 variant="primary"
                 size="md"
                 className="w-full sm:w-auto text-[12px] tracking-[0.08em] px-7 py-4"
               >
-                Schedule a Confidential Conversation
+                Request My Complimentary Assessment
               </Button>
               <Button
-                href="#inquiry"
+                href="#schedule"
                 variant="secondary"
                 size="md"
                 className="w-full sm:w-auto border-navy/40 text-[13px] px-7 py-4"
               >
-                Send an Inquiry
+                Schedule a Confidential Conversation
               </Button>
             </div>
           </div>

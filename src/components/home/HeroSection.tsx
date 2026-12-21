@@ -17,30 +17,39 @@ export function HeroSection() {
             </div>
 
             <h1 className="font-serif text-[34px] font-bold leading-[1.15] tracking-[-0.015em] text-navy md:text-[48px] lg:text-[52px]">
-              A partner in the
-              <br />
-              business you&rsquo;ve built.
+              Unlock the value of the business you&rsquo;ve built.
             </h1>
 
-            <p className="mt-5 font-serif text-[22px] font-normal leading-[1.35] text-slate md:text-[26px]">
-              More flexibility for what comes next.
+            <p className="mt-4 font-serif text-[22px] font-normal leading-[1.35] text-slate md:text-[26px]">
+              Without having to retire.
             </p>
 
-            <p className="mt-5 max-w-[490px] font-sans text-[16px] leading-[1.6] text-slate md:text-[17px]">
-              Providence partners with established independent FIA producers to
-              explore liquidity, continued growth and transition options&mdash;on
-              their own timeline.
+            <p className="mt-5 max-w-[540px] font-sans text-[16px] leading-[1.6] text-slate md:text-[17px]">
+              You&rsquo;ve spent years earning your clients&rsquo; trust and
+              building your practice. Providence Advisor Transitions helps
+              independent fixed indexed annuity (FIA) advisors explore the sale
+              of all or part of an eligible book while planning the role they
+              want to play next.
             </p>
 
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4">
-              <Button
-                href="/contact"
-                variant="primary"
-                size="md"
-                className="w-full sm:w-auto text-[12px] tracking-[0.08em] px-7 py-4"
-              >
-                Schedule a Confidential Conversation
-              </Button>
+            <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-start sm:gap-4">
+              <div className="flex flex-col">
+                <Button
+                  href="/contact#assessment"
+                  variant="primary"
+                  size="md"
+                  className="w-full sm:w-auto text-[12px] tracking-[0.08em] px-7 py-4"
+                >
+                  Request My Complimentary Assessment
+                </Button>
+                <p className="mt-2.5 font-sans text-[13px] leading-[1.5] text-slate">
+                  Complimentary. Confidential. No obligation.
+                  <br />
+                  No client names, policy numbers or detailed business records
+                  required.
+                </p>
+              </div>
+
               <Button
                 href="/partnership-pathways"
                 variant="secondary"

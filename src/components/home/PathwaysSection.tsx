@@ -3,25 +3,27 @@ import Link from "next/link";
 import { ArrowRight, Handshake, Landmark, TrendingUp } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
+import { Button } from "@/components/ui/Button";
 
 const PATHWAYS = [
   {
     title: "INVEST & GROW",
     description:
-      "Create liquidity from an existing FIA book while continuing to produce and grow.",
+      "Explore an upfront payment while continuing to write new business.",
     href: "/partnership-pathways#invest-and-grow",
     Icon: TrendingUp,
   },
   {
     title: "PARTNER & TRANSITION",
     description:
-      "Create financial flexibility while developing a gradual, collaborative succession plan.",
+      "Hand over responsibilities gradually and explore potential ongoing income from qualifying future business with existing clients.",
     href: "/partnership-pathways#partner-and-transition",
     Icon: Handshake,
   },
   {
     title: "RETIRE ON YOUR TERMS",
-    description: "Explore an orderly, negotiated exit when you're ready.",
+    description:
+      "Plan your departure and introduce clients to the people who will support them.",
     href: "/partnership-pathways#retire-on-your-terms",
     Icon: Landmark,
   },
@@ -30,17 +32,13 @@ const PATHWAYS = [
 interface PathwaysSectionProps {
   headingTitle?: ReactNode;
   subtitle?: string;
+  showCompareCta?: boolean;
 }
 
 export function PathwaysSection({
-  headingTitle = (
-    <>
-      Three pathways. One
-      <br />
-      flexible partnership.
-    </>
-  ),
-  subtitle = "Each pathway carries equal standing. Discussions are tailored to what you want to preserve and build next.",
+  headingTitle = "Three ways forward",
+  subtitle = "",
+  showCompareCta = true,
 }: PathwaysSectionProps) {
   return (
     <section className="bg-warm-white py-16 md:py-20 lg:py-24">
@@ -72,7 +70,7 @@ export function PathwaysSection({
                   </h3>
                 </div>
 
-                <p className="max-w-[440px] font-sans text-[15px] leading-[1.6] text-slate lg:col-span-5">
+                <p className="max-w-[460px] font-sans text-[15px] leading-[1.6] text-slate lg:col-span-5">
                   {description}
                 </p>
 
@@ -86,6 +84,20 @@ export function PathwaysSection({
             </Link>
           ))}
         </div>
+
+        {showCompareCta ? (
+          <div className="mt-8">
+            <Button
+              href="/partnership-pathways#comparison"
+              variant="secondary"
+              size="md"
+              className="border-navy/40 text-[13px] px-6 py-3.5"
+            >
+              <span>Compare the Three Pathways</span>
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            </Button>
+          </div>
+        ) : null}
       </Container>
     </section>
   );

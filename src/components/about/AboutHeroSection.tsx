@@ -17,32 +17,30 @@ export function AboutHeroSection() {
             </div>
 
             <h1 className="font-serif text-[34px] font-bold leading-[1.15] tracking-[-0.015em] text-navy md:text-[48px] lg:text-[52px]">
-              A partner in the
-              <br />
-              business you&rsquo;ve built.
+              Built around the business you&rsquo;ve built.
             </h1>
 
-            <p className="mt-5 font-serif text-[22px] font-normal leading-[1.35] text-slate md:text-[26px]">
-              More flexibility for what comes next.
+            <p className="mt-4 font-serif text-[22px] font-normal leading-[1.35] text-slate md:text-[26px]">
+              A personal approach to the future of your practice.
             </p>
 
-            <p className="mt-5 max-w-[520px] font-sans text-[16px] leading-[1.6] text-slate md:text-[17px]">
-              Providence works with established independent FIA producers to
-              explore opportunities for liquidity, continued growth and
-              transition&mdash;while respecting the business, relationships and
-              goals they have built over time.
-            </p>
-
-            <div className="mt-6 border-l-2 border-gold pl-4">
-              <p className="font-sans text-[14px] font-semibold leading-[1.5] text-navy">
-                Investing in established advisors &bull; Creating liquidity &bull;
-                Supporting continued growth
+            <div className="mt-5 max-w-[540px] space-y-4 font-sans text-[16px] leading-[1.6] text-slate md:text-[17px]">
+              <p>
+                An advisor who has spent twenty years serving a household knows
+                more than the dates on a contract. You know which questions come
+                up at every review, who else joins the meeting and when a phone
+                call matters most.
+              </p>
+              <p>
+                Those details are worth preserving. We start by asking what you
+                want to keep doing, what you&rsquo;d welcome help with and what
+                your clients should be able to count on.
               </p>
             </div>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4">
               <Button
-                href="/contact"
+                href="/contact#schedule"
                 variant="primary"
                 size="md"
                 className="w-full sm:w-auto text-[12px] tracking-[0.08em] px-7 py-4"

@@ -2,43 +2,50 @@ import type { Metadata } from "next";
 import { BookWorthHeroSection } from "@/components/book-worth/BookWorthHeroSection";
 import { BookWorthSections } from "@/components/book-worth/BookWorthSections";
 import { FaqAccordion, type FaqItem } from "@/components/shared/FaqAccordion";
+import { GuidePromoSection } from "@/components/shared/GuidePromoSection";
 import { CtaSection } from "@/components/home/CtaSection";
 
 export const metadata: Metadata = {
   title: "What Is Your Book Worth?",
   description:
-    "Understand the key business and portfolio characteristics that may influence the value of an established FIA book.",
+    "Understand the eight key factors that influence the value of an established FIA practice.",
 };
 
 const BOOK_WORTH_FAQ_ITEMS: readonly FaqItem[] = [
   {
-    question: "What factors may influence the value of an FIA book?",
-    answer: "[Response pending client input and approval.]",
+    question: "Do I have to be ready to retire?",
+    answer:
+      "No. You can request an assessment while you\u2019re actively growing your practice.",
   },
   {
-    question: "Does portfolio composition matter?",
+    question: "Can I explore selling only part of my book?",
     answer:
-      "Yes. Product mix, contract structures, and policy vintage are among the key factors reviewed when evaluating an FIA book.",
+      "Yes. We can discuss which business may qualify, subject to contractual and carrier requirements.",
   },
   {
-    question: "How are carrier and contract profiles considered?",
+    question: "Am I obligated to sell?",
     answer:
-      "Issuing carrier diversification, ratings, and applicable contract and transferability terms are reviewed as part of overall evaluation.",
+      "No. The preliminary assessment is complimentary and does not commit you to a transaction.",
   },
   {
-    question: "Do policy age and surrender schedules matter?",
+    question: "Can I keep writing new business?",
     answer:
-      "Yes. Policy vintage, remaining surrender periods, and historical persistency help inform projected longevity.",
+      "Certain arrangements allow continued production. We\u2019ll explain the placement requirements and any exclusivity terms before you decide.",
   },
   {
-    question: "Does the intended partnership pathway matter?",
+    question: "How can I use the proceeds?",
     answer:
-      "Yes. Valuation and structure are considered alongside your objectives for continued production, gradual transition, or an orderly exit.",
+      "You choose how to use unrestricted proceeds. You may want to reinvest in the practice, set funds aside or pursue a personal goal.",
   },
   {
-    question: "Can I discuss my business before deciding what comes next?",
+    question: "Will you contact my clients during valuation?",
     answer:
-      "Yes. Initial conversations are exploratory, confidential, and carry no obligation.",
+      "We\u2019ll ask for your permission before contacting any of your clients.",
+  },
+  {
+    question: "How long does a formal review take?",
+    answer:
+      "Timing depends on the records available, the complexity of the book and any carrier questions. We\u2019ll discuss a timeline once we understand the scope.",
   },
 ];
 
@@ -47,12 +54,21 @@ export default function BookWorthPage() {
     <>
       <BookWorthHeroSection />
       <BookWorthSections />
-      <FaqAccordion
-        note="[Client input required]"
-        items={BOOK_WORTH_FAQ_ITEMS}
+      <div id="faq" className="scroll-mt-20">
+        <FaqAccordion
+          eyebrow="FAQ"
+          title="Questions advisors ask"
+          note=""
+          items={BOOK_WORTH_FAQ_ITEMS}
+          bgClass="bg-pure-white"
+        />
+      </div>
+      <GuidePromoSection
+        title="Prefer to read first?"
+        description="The Hidden Value of Your Annuity Practice includes a practical checklist for comparing offers beyond the upfront payment."
         bgClass="bg-warm-white"
       />
-      <CtaSection subtitle="A thoughtful investment. Greater financial flexibility. Your business, still moving forward." />
+      <CtaSection />
     </>
   );
 }

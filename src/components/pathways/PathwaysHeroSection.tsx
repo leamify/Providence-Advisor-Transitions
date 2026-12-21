@@ -17,25 +17,27 @@ export function PathwaysHeroSection() {
             </div>
 
             <h1 className="font-serif text-[34px] font-bold leading-[1.15] tracking-[-0.015em] text-navy md:text-[48px] lg:text-[52px]">
-              Three pathways. One
-              <br />
-              flexible partnership.
+              Three pathways. One flexible partnership.
             </h1>
 
-            <p className="mt-5 max-w-[520px] font-sans text-[16px] leading-[1.6] text-slate md:text-[17px]">
-              Every producer&rsquo;s business and objectives are different.
-              Providence offers three pathways to explore liquidity, continued
-              production and transition options around what comes next.
+            <p className="mt-4 font-serif text-[22px] font-normal leading-[1.35] text-slate md:text-[26px]">
+              Where you go from here is up to you.
+            </p>
+
+            <p className="mt-5 max-w-[540px] font-sans text-[16px] leading-[1.6] text-slate md:text-[17px]">
+              You may want capital to expand your practice, more time away from
+              the office or a clear date to hand over the reins. Start with the
+              path that best describes your priorities today.
             </p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4">
               <Button
-                href="/contact"
+                href="/contact#assessment"
                 variant="primary"
                 size="md"
                 className="w-full sm:w-auto text-[12px] tracking-[0.08em] px-7 py-4"
               >
-                Schedule a Confidential Conversation
+                Request My Complimentary Assessment
               </Button>
               <Button
                 href="/how-it-works"

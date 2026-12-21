@@ -80,7 +80,7 @@ export function Header() {
 
           <div className="hidden lg:block">
             <Button
-              href="/contact"
+              href="/contact#schedule"
               variant="primary"
               size="sm"
               className={`normal-case tracking-normal transition-all duration-200 ${
@@ -119,7 +119,7 @@ export function Header() {
               ))}
               <div className="pt-2">
                 <Button
-                  href="/contact"
+                  href="/contact#schedule"
                   variant="primary"
                   size="md"
                   className="w-full"

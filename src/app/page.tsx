@@ -1,10 +1,10 @@
 import { HeroSection } from "@/components/home/HeroSection";
 import { ApproachSection } from "@/components/home/ApproachSection";
 import { PathwaysSection } from "@/components/home/PathwaysSection";
-import { HowItWorksSection } from "@/components/home/HowItWorksSection";
-import { BookWorthSection } from "@/components/home/BookWorthSection";
-import { FaqSection } from "@/components/home/FaqSection";
 import { CtaSection } from "@/components/home/CtaSection";
+import { HowItWorksSection } from "@/components/home/HowItWorksSection";
+import { FaqSection } from "@/components/home/FaqSection";
+import { GuidePromoSection } from "@/components/shared/GuidePromoSection";
 
 export default function HomePage() {
   return (
@@ -12,10 +12,10 @@ export default function HomePage() {
       <HeroSection />
       <ApproachSection />
       <PathwaysSection />
-      <HowItWorksSection />
-      <BookWorthSection />
-      <FaqSection />
       <CtaSection />
+      <HowItWorksSection />
+      <FaqSection />
+      <GuidePromoSection />
     </>
   );
 }

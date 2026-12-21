@@ -17,25 +17,23 @@ export function BookWorthHeroSection() {
             </div>
 
             <h1 className="font-serif text-[34px] font-bold leading-[1.15] tracking-[-0.015em] text-navy md:text-[48px] lg:text-[52px]">
-              Understanding the value
-              <br />
-              of your FIA business.
+              What is the true value of your annuity practice?
             </h1>
 
-            <p className="mt-5 max-w-[520px] font-sans text-[16px] leading-[1.6] text-slate md:text-[17px]">
-              Several factors may influence the value of an existing FIA book.
-              Understanding the composition, documentation, carrier profile and
-              continuity of the business can help frame the discussion.
+            <p className="mt-5 max-w-[540px] font-sans text-[16px] leading-[1.6] text-slate md:text-[17px]">
+              Account value gives us a starting point. To understand what a
+              potential buyer could acquire and how clients would be served, we
+              look at the details behind that number.
             </p>
 
             <div className="mt-8">
               <Button
-                href="/contact"
+                href="/contact#assessment"
                 variant="primary"
                 size="md"
                 className="w-full sm:w-auto text-[12px] tracking-[0.08em] px-7 py-4"
               >
-                Schedule a Confidential Conversation
+                Request My Complimentary Assessment
               </Button>
             </div>
           </div>
