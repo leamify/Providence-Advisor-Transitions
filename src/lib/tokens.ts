@@ -20,6 +20,7 @@ export const BRAND_ASSETS = {
   pathwayRetireTerms: "/images/pathways/retire-terms.png",
   bookWorthHero: "/images/book-worth/hero.png",
   contactHero: "/images/contact/hero.png",
+  guideCover: "/images/The_Hidden_Value_of_Your_Annuity_Practice.jpg",
 } as const;
 
 export const COLORS = {

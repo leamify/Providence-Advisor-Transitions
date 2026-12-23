@@ -1,4 +1,5 @@
-import { BookOpen } from "lucide-react";
+import Image from "next/image";
+import { BRAND_ASSETS } from "@/lib/tokens";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
 
@@ -21,23 +22,15 @@ export function GuidePromoSection({
     <section className={`border-t border-border/60 ${bgClass} py-16 md:py-20`}>
       <Container>
         <div className="grid grid-cols-1 items-center gap-10 border border-border bg-pure-white p-7 md:p-10 lg:grid-cols-12 lg:gap-12">
-          <div className="lg:col-span-4">
-            <div className="flex aspect-[4/3] flex-col justify-between border border-gold/60 bg-navy p-6 text-pure-white">
-              <div className="flex items-center justify-between">
-                <span className="font-sans text-[10px] font-semibold uppercase tracking-[0.16em] text-gold">
-                  PROVIDENCE GUIDE
-                </span>
-                <BookOpen className="h-4 w-4 text-gold" aria-hidden="true" />
-              </div>
-              <div>
-                <p className="font-serif text-[19px] font-bold leading-[1.3] text-pure-white">
-                  The Hidden Value of Your Annuity Practice
-                </p>
-                <p className="mt-2 font-sans text-[12px] text-pure-white/75">
-                  Includes a practical checklist &amp; printable comparison
-                  worksheet
-                </p>
-              </div>
+          <div className="flex justify-center lg:col-span-4">
+            <div className="w-full max-w-[260px] border border-border bg-warm-white p-1.5">
+              <Image
+                src={BRAND_ASSETS.guideCover}
+                alt="The Hidden Value of Your Annuity Practice — A Guide for Independent FIA Advisors"
+                width={612}
+                height={792}
+                className="h-auto w-full object-contain"
+              />
             </div>
           </div>
 
