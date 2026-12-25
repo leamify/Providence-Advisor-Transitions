@@ -17,6 +17,12 @@ export function PerspectiveSection() {
               theme="dark"
               title="Institutional resources. A boutique approach."
             />
+            <p className="mt-5 font-sans text-[16px] leading-[1.65] text-pure-white/85 md:text-[17px]">
+              Providence combines a disciplined acquisition process with the
+              personal attention of a boutique organization. Our focus is on
+              building enduring partnerships with a select group of independent
+              professionals.
+            </p>
             <div className="mt-6 h-px w-12 bg-gold" aria-hidden="true" />
           </div>
 

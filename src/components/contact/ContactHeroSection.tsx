@@ -25,6 +25,17 @@ export function ContactHeroSection() {
               practice.
             </p>
 
+            <div className="mt-6 max-w-[540px] border-l-2 border-gold pl-4">
+              <p className="font-serif text-[16px] font-bold text-navy">
+                Every conversation begins privately.
+              </p>
+              <p className="mt-1 font-sans text-[14px] leading-[1.6] text-slate md:text-[15px]">
+                Your inquiry will be reviewed personally by a member of our team.
+                There is no obligation to proceed, and no detailed business
+                information is required to begin a conversation.
+              </p>
+            </div>
+
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4">
               <Button
                 href="#assessment"

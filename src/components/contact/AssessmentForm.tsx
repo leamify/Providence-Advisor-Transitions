@@ -194,7 +194,7 @@ export function AssessmentForm() {
 
     setSubmitted(true);
     setSubmitting(false);
-    trackConversionEvent("assessment_submitted");
+    trackConversionEvent("assessment_completed");
   };
 
   if (submitted) {
@@ -233,6 +233,17 @@ export function AssessmentForm() {
 
   return (
     <div className="border border-border bg-pure-white p-6 md:p-9">
+      <div className="mb-6 border border-gold/70 border-l-4 border-l-gold bg-warm-white p-5">
+        <p className="font-serif text-[16px] font-bold text-navy">
+          Your clients&rsquo; privacy matters.
+        </p>
+        <p className="mt-1.5 font-sans text-[14px] leading-[1.6] text-slate">
+          Please provide only general information about your practice. Do not
+          submit client names, individual policy details, financial statements
+          or other confidential client information through this website.
+        </p>
+      </div>
+
       <p className="border-l-2 border-gold pl-4 font-sans text-[14px] leading-[1.6] text-slate">
         Estimates are fine. Please use broad ranges only and leave out all
         client and policy details. We&rsquo;ll use your answers to prepare for

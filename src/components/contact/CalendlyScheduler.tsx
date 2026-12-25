@@ -18,7 +18,7 @@ export function CalendlyScheduler() {
         "event" in event.data &&
         (event.data as { event?: string }).event === "calendly.event_scheduled"
       ) {
-        trackConversionEvent("booking_completed");
+        trackConversionEvent("appointment_scheduled");
       }
     };
 

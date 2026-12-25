@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { AboutHeroSection } from "@/components/about/AboutHeroSection";
 import { PerspectiveSection } from "@/components/about/PerspectiveSection";
+import { DiscretionSection } from "@/components/about/DiscretionSection";
 import { WhoWeWorkWithSection } from "@/components/about/WhoWeWorkWithSection";
 import { CtaSection } from "@/components/home/CtaSection";
 
@@ -15,6 +16,7 @@ export default function AboutPage() {
     <>
       <AboutHeroSection />
       <PerspectiveSection />
+      <DiscretionSection />
       <WhoWeWorkWithSection />
       <CtaSection
         title="What would you like to keep doing?"

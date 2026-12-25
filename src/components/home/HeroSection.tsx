@@ -24,13 +24,20 @@ export function HeroSection() {
               Without having to retire.
             </p>
 
-            <p className="mt-5 max-w-[540px] font-sans text-[16px] leading-[1.6] text-slate md:text-[17px]">
-              You&rsquo;ve spent years earning your clients&rsquo; trust and
-              building your practice. Providence Advisor Transitions helps
-              independent fixed indexed annuity (FIA) advisors explore the sale
-              of all or part of an eligible book while planning the role they
-              want to play next.
-            </p>
+            <div className="mt-5 max-w-[540px] space-y-3.5 font-sans text-[16px] leading-[1.6] text-slate md:text-[17px]">
+              <p>
+                You&rsquo;ve spent years earning your clients&rsquo; trust and
+                building your practice. Providence Advisor Transitions helps
+                independent fixed indexed annuity (FIA) advisors explore the
+                sale of all or part of an eligible book while planning the role
+                they want to play next.
+              </p>
+              <p>
+                We selectively pursue partnerships with established independent
+                advisors who share our commitment to professional integrity,
+                long-term relationships and exceptional client service.
+              </p>
+            </div>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-start sm:gap-4">
               <div className="flex flex-col">

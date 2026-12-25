@@ -1,8 +1,8 @@
 export type ConversionEventName =
-  | "assessment_submitted"
-  | "inquiry_submitted"
-  | "booking_completed"
-  | "guide_downloaded";
+  | "assessment_completed"
+  | "private_inquiry_submitted"
+  | "ebook_downloaded"
+  | "appointment_scheduled";
 
 declare global {
   interface Window {
@@ -12,12 +12,23 @@ declare global {
   }
 }
 
+const firedInView = new Set<string>();
+
 /**
  * Fires a consent-aware, PII-free conversion event when analytics is configured
  * and consent is granted. Never transmits names, emails, phones, or answers.
+ * Deduplicates repeated calls for the same event+token within a page view.
  */
-export function trackConversionEvent(eventName: ConversionEventName): void {
+export function trackConversionEvent(
+  eventName: ConversionEventName,
+  dedupeKey?: string,
+): void {
   if (typeof window === "undefined") {
+    return;
+  }
+
+  const key = dedupeKey ?? eventName;
+  if (firedInView.has(key)) {
     return;
   }
 
@@ -27,6 +38,8 @@ export function trackConversionEvent(eventName: ConversionEventName): void {
   if (!gaId || !hasConsent) {
     return;
   }
+
+  firedInView.add(key);
 
   if (typeof window.gtag === "function") {
     window.gtag("event", eventName);

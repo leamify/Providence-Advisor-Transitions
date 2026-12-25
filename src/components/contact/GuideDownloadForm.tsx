@@ -160,7 +160,12 @@ export function GuideDownloadForm() {
             <div className="mt-5 flex flex-col gap-3 sm:flex-row sm:items-center">
               <a
                 href={downloadUrl}
-                onClick={() => trackConversionEvent("guide_downloaded")}
+                onClick={() =>
+                  trackConversionEvent(
+                    "ebook_downloaded",
+                    `ebook_downloaded:${downloadUrl}`,
+                  )
+                }
                 className="inline-flex items-center justify-center gap-2 rounded-[2px] border border-navy bg-navy px-6 py-3.5 font-sans text-[12px] font-semibold uppercase tracking-[0.08em] text-pure-white transition-colors hover:bg-navy-soft"
               >
                 <Download className="h-4 w-4" aria-hidden="true" />

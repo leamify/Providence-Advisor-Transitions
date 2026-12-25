@@ -89,7 +89,7 @@ export function InquiryForm() {
 
     setSubmitted(true);
     setSubmitting(false);
-    trackConversionEvent("inquiry_submitted");
+    trackConversionEvent("private_inquiry_submitted");
   };
 
   if (submitted) {
