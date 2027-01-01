@@ -162,8 +162,8 @@ export function GuideDownloadForm() {
                 href={downloadUrl}
                 onClick={() =>
                   trackConversionEvent(
-                    "ebook_downloaded",
-                    `ebook_downloaded:${downloadUrl}`,
+                    "ebook_download_clicked",
+                    `ebook_download_clicked:${downloadUrl}`,
                   )
                 }
                 className="inline-flex items-center justify-center gap-2 rounded-[2px] border border-navy bg-navy px-6 py-3.5 font-sans text-[12px] font-semibold uppercase tracking-[0.08em] text-pure-white transition-colors hover:bg-navy-soft"

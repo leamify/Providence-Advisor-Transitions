@@ -6,6 +6,7 @@ import { Footer } from "@/components/layout/Footer";
 import { PageTransition } from "@/components/layout/PageTransition";
 import { BackToTop } from "@/components/layout/BackToTop";
 import { SignOutButton } from "@/components/layout/SignOutButton";
+import { AnalyticsConsent } from "@/components/layout/AnalyticsConsent";
 
 const libreBaskerville = Libre_Baskerville({
   subsets: ["latin"],
@@ -53,6 +54,7 @@ export default function RootLayout({
         <Footer />
         <SignOutButton />
         <BackToTop />
+        <AnalyticsConsent />
       </body>
     </html>
   );

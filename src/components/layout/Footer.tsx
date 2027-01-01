@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { BRAND_ASSETS, SITE_NAVIGATION } from "@/lib/tokens";
+import { OPEN_CONSENT_EVENT } from "@/components/layout/AnalyticsConsent";
 import { Container } from "@/components/ui/Container";
 
 export function Footer() {
@@ -54,7 +55,7 @@ export function Footer() {
             negotiated documentation.
           </p>
 
-          <div className="flex shrink-0 items-center gap-6 font-sans text-[12px] text-pure-white/70">
+          <div className="flex shrink-0 flex-wrap items-center gap-6 font-sans text-[12px] text-pure-white/70">
             <Link
               href="/privacy-policy"
               className="transition-colors hover:text-pure-white"
@@ -67,6 +68,13 @@ export function Footer() {
             >
               Legal Disclosures
             </Link>
+            <button
+              type="button"
+              onClick={() => window.dispatchEvent(new Event(OPEN_CONSENT_EVENT))}
+              className="transition-colors hover:text-pure-white cursor-pointer"
+            >
+              Analytics Preferences
+            </button>
           </div>
         </div>
       </Container>

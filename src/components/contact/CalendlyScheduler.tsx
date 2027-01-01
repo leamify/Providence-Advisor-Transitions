@@ -12,6 +12,10 @@ export function CalendlyScheduler() {
     if (!calendlyUrl) return;
 
     const handleMessage = (event: MessageEvent) => {
+      if (event.origin !== "https://calendly.com") {
+        return;
+      }
+
       if (
         event.data &&
         typeof event.data === "object" &&

@@ -1,7 +1,7 @@
 export type ConversionEventName =
   | "assessment_completed"
   | "private_inquiry_submitted"
-  | "ebook_downloaded"
+  | "ebook_download_clicked"
   | "appointment_scheduled";
 
 declare global {
